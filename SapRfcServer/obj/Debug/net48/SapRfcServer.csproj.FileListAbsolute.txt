@@ -1,0 +1,17 @@
+C:\distrib\RFC_Server\SapRfcServer\obj\Debug\net48\SapRfcServer.csproj.AssemblyReference.cache
+C:\distrib\RFC_Server\SapRfcServer\obj\Debug\net48\SapRfcServer.GeneratedMSBuildEditorConfig.editorconfig
+C:\distrib\RFC_Server\SapRfcServer\obj\Debug\net48\SapRfcServer.AssemblyInfoInputs.cache
+C:\distrib\RFC_Server\SapRfcServer\obj\Debug\net48\SapRfcServer.AssemblyInfo.cs
+C:\distrib\RFC_Server\SapRfcServer\obj\Debug\net48\SapRfcServer.csproj.CoreCompileInputs.cache
+C:\distrib\RFC_Server\SapRfcServer\bin\Debug\net48\SapRfcServer.exe.config
+C:\distrib\RFC_Server\SapRfcServer\bin\Debug\net48\SapRfcServer.exe
+C:\distrib\RFC_Server\SapRfcServer\bin\Debug\net48\SapRfcServer.pdb
+C:\distrib\RFC_Server\SapRfcServer\bin\Debug\net48\sapnco.dll
+C:\distrib\RFC_Server\SapRfcServer\bin\Debug\net48\sapnco_utils.dll
+C:\distrib\RFC_Server\SapRfcServer\bin\Debug\net48\sapnco.pdb
+C:\distrib\RFC_Server\SapRfcServer\bin\Debug\net48\sapnco_utils.pdb
+C:\distrib\RFC_Server\SapRfcServer\obj\Debug\net48\SapRfcSe.88D7B62E.Up2Date
+C:\distrib\RFC_Server\SapRfcServer\obj\Debug\net48\SapRfcServer.exe
+C:\distrib\RFC_Server\SapRfcServer\obj\Debug\net48\SapRfcServer.pdb
+C:\distrib\RFC_Server\SapRfcServer\bin\Debug\net48\System.Configuration.ConfigurationManager.dll
+C:\distrib\RFC_Server\SapRfcServer\bin\Debug\net48\App.config

@@ -1,0 +1,19 @@
+# build outputs
+bin/
+obj/
+.vs/
+
+# logs
+*.log
+*.old*
+dev_nco_rfc.log*
+dev_nco_rfc.log.old1
+
+# user/ide files
+*.user
+*.suo
+
+# compiled artifacts (на всякий)
+*.exe
+*.dll
+*.pdb
