@@ -15,14 +15,6 @@ namespace SapRfcServer
             var repo = new RfcConfigParameters();
             repo.Add(RfcConfigParameters.Name, "REPO");
 
-            // TODO: позже заменим на реальные параметры SAP
-            //repo.Add(RfcConfigParameters.AppServerHost, "sapusd.s4h.uzauto.uz");
-            //repo.Add(RfcConfigParameters.SystemNumber, "00");
-            //repo.Add(RfcConfigParameters.Client, "001");
-            //repo.Add(RfcConfigParameters.User, "ralekseev");
-            //repo.Add(RfcConfigParameters.Password, "");
-            //repo.Add(RfcConfigParameters.Language, "EN");
-
              repo.Add(RfcConfigParameters.AppServerHost, ConfigurationManager.AppSettings["repo.ashost"]);
              repo.Add(RfcConfigParameters.SystemNumber, ConfigurationManager.AppSettings["repo.sysnr"]);
              repo.Add(RfcConfigParameters.Client, ConfigurationManager.AppSettings["repo.client"]);
